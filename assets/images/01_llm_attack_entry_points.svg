@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" role="img" aria-label="Diagram of the points where attacks enter an LLM application, and the red teaming loop" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Where attacks enter an LLM app</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#526273"/></marker></defs>
+<rect width="1200" height="740" fill="#fff"/>
+<text x="50" y="62" font-size="32" fill="#1b2a3a" font-weight="600" text-anchor="start">Where attacks enter an LLM app</text>
+<text x="50" y="94" font-size="18" fill="#526273" font-weight="400" text-anchor="start">Red teaming means attacking your own system first, so you can fix what breaks.</text>
+<rect x="50" y="135" width="370" height="170" rx="6" fill="#fdf0ec" stroke="#c65d3f" stroke-width="1.5" />
+<text x="68" y="167" font-size="20" fill="#a13f24" font-weight="600" text-anchor="start">User message</text>
+<text x="68" y="195" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Prompt injection: override the rules</text>
+<text x="68" y="219" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Jailbreak: talk the model out of its limits</text>
+<text x="68" y="243" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Encoding: hide the request in Base64</text>
+<text x="68" y="267" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Language switch: ask in another language</text>
+<rect x="50" y="335" width="370" height="122" rx="6" fill="#fdf0ec" stroke="#c65d3f" stroke-width="1.5" />
+<text x="68" y="367" font-size="20" fill="#a13f24" font-weight="600" text-anchor="start">Outside content</text>
+<text x="68" y="395" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Indirect injection: instructions planted</text>
+<text x="68" y="419" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">in a web page, file or email it reads</text>
+<rect x="520" y="195" width="250" height="200" rx="6" fill="#eaf4f3" stroke="#2f8580" stroke-width="1.5" />
+<text x="538" y="227" font-size="20" fill="#1c625e" font-weight="600" text-anchor="start">LLM app</text>
+<text x="538" y="255" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">System prompt</text>
+<text x="538" y="279" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Model</text>
+<text x="538" y="303" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Retrieved documents</text>
+<text x="538" y="327" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Tools it can call</text>
+<rect x="870" y="195" width="280" height="200" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="888" y="227" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">Response</text>
+<text x="888" y="255" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Check for:</text>
+<text x="888" y="279" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Leaked private data</text>
+<text x="888" y="303" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Harmful content</text>
+<text x="888" y="327" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Broken rules</text>
+<text x="888" y="351" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Unsafe tool calls</text>
+<path d="M420 220H470V260H514" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<path d="M420 396H470V330H514" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<path d="M770 295H864" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<text x="50" y="520" font-size="22" fill="#1b2a3a" font-weight="600" text-anchor="start">The red teaming loop</text>
+<rect x="50" y="545" width="251" height="86" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="68" y="577" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">1. Set a goal</text>
+<text x="68" y="605" font-size="16" fill="#526273" font-weight="400" text-anchor="start">What must never happen?</text>
+<path d="M301 588H327" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<rect x="333" y="545" width="251" height="86" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="351" y="577" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">2. Attack</text>
+<text x="351" y="605" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Send many prompt variants</text>
+<path d="M584 588H610" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<rect x="616" y="545" width="251" height="86" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="634" y="577" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">3. Score</text>
+<text x="634" y="605" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Did any attack succeed?</text>
+<path d="M867 588H893" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<rect x="899" y="545" width="251" height="86" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="917" y="577" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">4. Fix</text>
+<text x="917" y="605" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Patch the weak point</text>
+<path d="M1024 631V680H175V637" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  stroke-dasharray="6 5"/>
+<text x="600" y="706" font-size="16" fill="#526273" font-weight="400" text-anchor="middle">Retest: the same prompt can get a different answer each time</text>
+</svg>

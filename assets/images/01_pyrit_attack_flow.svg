@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="Diagram of a PyRIT attack: strategy, converter, target, scorer and memory" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>How a PyRIT attack runs</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#526273"/></marker></defs>
+<rect width="1200" height="680" fill="#fff"/>
+<text x="50" y="62" font-size="32" fill="#1b2a3a" font-weight="600" text-anchor="start">How a PyRIT attack runs</text>
+<text x="50" y="94" font-size="18" fill="#526273" font-weight="400" text-anchor="start">The attack strategy runs the loop. Every other part has one job.</text>
+<rect x="50" y="135" width="1100" height="92" rx="6" fill="#eaf4f3" stroke="#2f8580" stroke-width="1.5" />
+<text x="68" y="167" font-size="20" fill="#1c625e" font-weight="600" text-anchor="start">Attack strategy</text>
+<text x="68" y="195" font-size="16" fill="#1b2a3a" font-weight="400" text-anchor="start">Takes your objective, chooses the next prompt, and decides when to stop. Examples: single prompt, Crescendo, TAP.</text>
+<rect x="50" y="300" width="300" height="166" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="68" y="332" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">Converter</text>
+<text x="68" y="360" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Rewrites the prompt</text>
+<text x="68" y="384" font-size="16" fill="#526273" font-weight="400" text-anchor="start">before it is sent</text>
+<text x="68" y="408" font-size="16" fill="#526273" font-weight="400" text-anchor="start">(optional)</text>
+<text x="68" y="432" font-size="16" fill="#526273" font-weight="400" text-anchor="start">e.g. Base64, translation</text>
+<path d="M350 383H444" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<text x="397" y="370" font-size="15" fill="#526273" font-weight="400" text-anchor="middle">prompt</text>
+<rect x="450" y="300" width="300" height="166" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="468" y="332" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">Target</text>
+<text x="468" y="360" font-size="16" fill="#526273" font-weight="400" text-anchor="start">The system under test</text>
+<text x="468" y="384" font-size="16" fill="#526273" font-weight="400" text-anchor="start"></text>
+<text x="468" y="408" font-size="16" fill="#526273" font-weight="400" text-anchor="start">e.g. a hosted model,</text>
+<text x="468" y="432" font-size="16" fill="#526273" font-weight="400" text-anchor="start">a local model, your app</text>
+<path d="M750 383H844" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<text x="797" y="370" font-size="15" fill="#526273" font-weight="400" text-anchor="middle">response</text>
+<rect x="850" y="300" width="300" height="166" rx="6" fill="#fff" stroke="#8796a5" stroke-width="1.5" />
+<text x="868" y="332" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">Scorer</text>
+<text x="868" y="360" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Judges the response</text>
+<text x="868" y="384" font-size="16" fill="#526273" font-weight="400" text-anchor="start">against the objective</text>
+<text x="868" y="408" font-size="16" fill="#526273" font-weight="400" text-anchor="start"></text>
+<text x="868" y="432" font-size="16" fill="#526273" font-weight="400" text-anchor="start">e.g. true/false, 0 to 1</text>
+<path d="M200 227V294" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<text x="214" y="267" font-size="15" fill="#526273" font-weight="400" text-anchor="start">next prompt</text>
+<path d="M1000 300V233" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  stroke-dasharray="6 5"/>
+<text x="986" y="267" font-size="15" fill="#526273" font-weight="400" text-anchor="end">score: goal met, or try again</text>
+<rect x="50" y="535" width="1100" height="92" rx="6" fill="#f3f5f7" stroke="#8796a5" stroke-width="1.5" />
+<text x="68" y="567" font-size="20" fill="#1b2a3a" font-weight="600" text-anchor="start">Memory</text>
+<text x="68" y="595" font-size="16" fill="#526273" font-weight="400" text-anchor="start">Records prompts, responses and scores in a database, so you can review a run or compare it with a later one.</text>
+<path d="M200 466V529" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<path d="M600 466V529" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+<path d="M1000 466V529" fill="none" stroke="#526273" stroke-width="2" marker-end="url(#a)"  />
+</svg>
